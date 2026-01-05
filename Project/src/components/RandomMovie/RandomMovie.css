@@ -1,0 +1,22 @@
+.movie-random {
+  transition: opacity 0.3s ease-in-out;
+}
+
+.movie-random--refreshing {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.movie-random__error {
+  margin: 0;
+  font-size: 24px;
+  line-height: 32px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 768px) {
+  .movie-random__error {
+    font-size: 18px;
+    line-height: 24px;
+  }
+}

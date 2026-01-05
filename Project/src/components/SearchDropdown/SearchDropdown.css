@@ -1,0 +1,38 @@
+.search-dropdown {
+  position: absolute;
+  top: 62px;
+  right: 0;
+  background-color: #393B3C;
+  border-radius: 8px;
+  z-index: 1000;
+  overflow-y: auto;
+  padding: 8px;
+  margin: 0;
+  min-width: 559px;
+  list-style-type: none;
+}
+
+.search-dropdown__error {
+  width: 100%;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+@media (max-width: 1150px) {
+  .search-dropdown {
+    min-width: 450px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .search-dropdown {
+    position: fixed;
+    top: 80px;
+    left: 20px;
+    right: 20px;
+    padding: 24px 20px;
+    border-radius: 6px;
+    display: flex;
+    gap: 16px;
+    min-width: unset;
+  }
+}

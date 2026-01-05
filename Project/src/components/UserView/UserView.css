@@ -1,0 +1,28 @@
+.user-view {
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 30px;
+  padding: 14px;
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+  width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 1024px) {
+  .user-view {
+    padding: 10px;
+    width: 54px;
+    height: 54px;
+  }
+}
+
+@media (max-width: 768px) {
+  .user-view {
+    padding: 8px;
+    width: 48px;
+    height: 48px;
+  }
+}

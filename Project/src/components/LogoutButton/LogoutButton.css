@@ -1,0 +1,10 @@
+.logout-button {
+  align-self: flex-start;
+  min-width: 262px;
+}
+
+@media (max-width: 768px) {
+  .logout-button {
+    width: 100%;
+  }
+}

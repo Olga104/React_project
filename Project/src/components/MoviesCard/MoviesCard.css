@@ -1,0 +1,205 @@
+.movie-card-compact {
+  display: flex;
+  height: 100%;
+  cursor: pointer;
+}
+
+.movie-card-compact__img {
+  border-radius: 16px;
+  max-width: 224px;
+  max-height: 336px;
+  height: 100%;
+}
+
+.movie-card__wrapper {
+  display: grid;
+  grid-template-columns: minmax(200px, 600px) minmax(200px, 680px);
+  align-items: center;
+}
+
+.movie-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0 20px 0 0;
+}
+
+.movie-card__header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.movie-card__rating {
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  display: flex;
+  gap: 4px;
+  padding: 4px 12px;
+  align-items: center;
+  border-radius: 16px;
+}
+
+.movie-card__rating--green {
+  background-color: #308E21;
+}
+
+.movie-card__rating--yellow {
+  background-color: #A59400;
+}
+
+.movie-card__rating--gray {
+  background-color: #777777;
+}
+
+.movie-card__rating--red {
+  background-color: #C82020;
+}
+
+.movie-card__meta {
+  display: flex;
+  gap: 16px;
+  font-size: 18px;
+  line-height: 24px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.movie-card__title {
+  font-size: 48px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 56px;
+}
+
+.movie-card__description {
+  font-size: 24px;
+  line-height: 32px;
+  margin: 0 0 44px 0;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.movie-card__actions {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.movie-card__trailer,
+.movie-card__about {
+  padding: 16px 48px;
+}
+
+
+.movie-card__favorite,
+.movie-card__refresh {
+  width: 68px;
+  height: 56px;
+}
+
+.movie-card__favorite svg path,
+.movie-card__refresh svg path {
+  transition: fill 0.3s ease-in;
+}
+
+.movie-card__favorite:hover svg path,
+.movie-card__refresh:hover svg path,
+.movie-card__favorite:focus-visible svg path,
+.movie-card__refresh:focus-visible svg path {
+  fill: #000000;
+}
+
+.movie-card__poster {
+  display: flex;
+}
+
+.movie-card__poster img {
+  border-radius: 16px;
+  object-fit: cover;
+  max-width: 100%;
+}
+
+.movie-card__error {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+  font-size: 24px;
+  line-height: 32px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (max-width: 1023px) {
+  .movie-card__wrapper {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .movie-card__info {
+    gap: 12px;
+    padding: 24px 0;
+  }
+
+  .movie-card__title {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .movie-card__poster {
+    grid-row: 1/2;
+    width: 100%;
+  }
+
+  .movie-card__poster img {
+    height: 393px;
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .movie-card__wrapper {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .movie-card__meta {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .movie-card__title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .movie-card__description {
+    font-size: 18px;
+    line-height: 24px;
+    margin: 0 0 20px 0;
+  }
+
+  .movie-card__actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .movie-card__trailer {
+    grid-column: 1/4;
+  }
+
+  .movie-card__trailer {
+    padding: 16px 40px;
+  }
+
+  .movie-card__about {
+    padding: 16px 36px;
+  }
+
+  .movie-card__poster img {
+    height: 234px;
+  }
+}

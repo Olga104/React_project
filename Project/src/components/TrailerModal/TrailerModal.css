@@ -1,0 +1,37 @@
+.trailer-content {
+  background-color: unset;
+  border-radius: unset;
+  padding: 0;
+  max-width: 960px;
+  max-height: 540px;
+}
+
+.trailer-modal {
+  display: flex;
+  flex-direction: column;
+}
+
+.trailer-modal__video {
+  position: relative;
+  width: 100%;
+  background: #000;
+  flex: 1;
+  min-height: 0;
+  aspect-ratio: 16/9;
+}
+
+.trailer-modal__video iframe,
+.trailer-modal__video video {
+  display: block;
+  border: none;
+}
+
+.trailer-modal__video video {
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .trailer {
+    background-color: rgba(10, 11, 11, 0.9);
+  }
+}

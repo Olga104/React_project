@@ -1,0 +1,123 @@
+.genre-movies {
+  padding: 64px 0 40px;
+}
+
+.genre-movies__wrapper {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.genre-movies__title {
+  margin: 0 0 62px;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+}
+
+.genre-movies__back-link {
+  color: #FFFFFF;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  transition: color 0.3s ease-in;
+}
+
+.genre-movies__back-link:hover,
+.genre-movies__back-link:focus-visible {
+  color: #B4A9FF;
+}
+
+.genre-movies__back-link:focus-visible {
+  outline: none;
+}
+
+.genre-movies__list {
+  grid-template-columns: repeat(auto-fit, 224px);
+  display: grid;
+  gap: 64px 40px;
+  list-style-type: none;
+  padding: 0;
+  margin: 0 0 64px;
+  justify-content: center;
+}
+
+.genre-movies__item {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0px 0px 80px 0px rgba(255, 255, 255, 0.33);
+  border-radius: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.genre-movies__item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.genre-movies__error,
+.genre-movies__empty {
+  text-align: center;
+  padding: 20px;
+  font-size: 24px;
+  color: #666666;
+}
+
+.genre-movies__load-more {
+  display: flex;
+  justify-content: center;
+}
+
+.genre-movies__load-more-btn {
+  padding: 16px 48px;
+}
+
+@media (max-width:768px) {
+  .genre-movies {
+    padding: 16px 0 40px;
+  }
+
+  .genre-movies__title {
+    margin: 0 0 40px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .genre-movies__back-link {
+    gap: 8px;
+  }
+
+  .genre-movies__arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .genre-movies__list {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: unset;
+    gap: 24px;
+    margin: 0 0 40px;
+    align-items: center;
+  }
+
+  .genre-movies__img {
+    max-width: 335px;
+    width: 100%;
+    max-height: 503px;
+    height: 100%;
+  }
+
+  .genre-movies__load-more-btn {
+    width: 100%;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

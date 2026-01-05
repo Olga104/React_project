@@ -1,0 +1,128 @@
+.movie-info {
+  padding: 32px 0 0;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.about-movie {
+  padding: 40px 0 120px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.about-movie__title {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 48px;
+  margin: 0 0 64px;
+}
+
+.about-movie__list {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.about-movie__item {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.about-movie__inner {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-width: 320px;
+}
+
+.about-movie__label {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.about-movie__dotted {
+  margin: 0 0 5px;
+  display: block;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.5);
+  flex-grow: 1;
+}
+
+.about-movie__value {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.about-movie__value::first-letter {
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .movie-info {
+    margin: -8px 0 0 0;
+    padding: 0;
+  }
+
+  .movie-info .movie-card__actions {
+    display: flex;
+    flex-wrap: nowrap;
+  }
+
+  .movie-info .movie-card__trailer {
+    width: 100%;
+  }
+
+
+  .movie-info img {
+    height: 260px;
+  }
+
+  .about-movie {
+    padding: 32px 0;
+  }
+
+  .about-movie__title {
+    font-size: 24px;
+    line-height: 32px;
+    margin: 0 0 40px;
+  }
+
+  .about-movie__list {
+    gap: 12px;
+  }
+
+  .about-movie__item {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .about-movie__label {
+    font-size: 14px;
+    line-height: 20px;
+    opacity: 0.5;
+  }
+
+  .about-movie__dotted {
+    display: none;
+  }
+
+  .about-movie__value {
+    font-size: 18px;
+    line-height: 24px;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

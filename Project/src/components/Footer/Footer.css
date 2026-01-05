@@ -1,0 +1,43 @@
+.footer {
+  padding: 40px 0;
+}
+
+.footer__wrapper {
+  display: flex;
+  gap: 24px;
+  justify-content: flex-end;
+}
+
+.footer__link {
+  transition: transform 0.3s ease-in;
+}
+
+.footer__link:hover,
+.footer__link:focus-visible {
+  transform: scale(1.1);
+}
+
+.footer__link:focus-visible {
+  outline: none;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 24px 0;
+  }
+
+  .footer__wrapper {
+    display: flex;
+    gap: 24px;
+    justify-content: flex-start;
+  }
+
+  .footer__link {
+    margin-bottom: 12px;
+  }
+
+  .footer__link svg {
+    width: 24px;
+    height: 24px;
+  }
+}

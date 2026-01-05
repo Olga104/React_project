@@ -1,0 +1,138 @@
+.search {
+  position: relative;
+  display: flex;
+  flex-grow: 1;
+  opacity: 1;
+}
+
+.search--mobile.search--expanded {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  padding: 16px 20px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.search__input {
+  padding: 12px 52px;
+  font-family: Play, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  color: #ffffff;
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background-color: #393b3c;
+  transition: border-color ease-in .3s;
+}
+
+.search__input:focus-visible,
+.search__input:hover {
+  outline: none;
+  border-color: #b4a9ff;
+}
+
+.search__input~svg path {
+  transition: fill 0.3s ease-in, fill-opacity 0.3s ease-in;
+}
+
+.search__input:hover~svg path,
+.search__input:focus-visible~svg path {
+  fill: #b4a9ff;
+  fill-opacity: 1;
+}
+
+.search__label {
+  width: 100%;
+}
+
+.search__icon-search {
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.search__icon-search--active path {
+  fill-opacity: 1;
+  transition: fill-opacity 0.3s ease-in;
+}
+
+.search__mobile-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  padding: 0;
+  position: relative;
+}
+
+.search__mobile-trigger::before {
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  content: '';
+}
+
+
+.search__icon-search-mobile path {
+  fill-opacity: 1;
+}
+
+.search__btn-close,
+.search__btn-main {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.search__btn-close::before,
+.search__btn-main::before {
+  position: absolute;
+  content: '';
+  width: 40px;
+  height: 40px;
+}
+
+.search__btn-close:hover path,
+.search__btn-close:focus-visible path {
+  fill-opacity: 1;
+}
+
+.search__btn-close:focus-visible {
+  outline: none;
+}
+
+@media (max-width: 768px) {
+  .search__input {
+    padding: 16px 52px;
+  }
+
+  .search--mobile.search--expanded .search__input {
+    padding: 16px 52px;
+    border-color: transparent;
+  }
+
+  .search__btn-icon path {
+    fill-opacity: 1;
+  }
+}

@@ -1,0 +1,49 @@
+.genres {
+  padding: 64px 0;
+}
+
+.genres__wrapper {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.genres__title {
+  font-size: 48px;
+  line-height: 56px;
+  font-weight: 700;
+  margin: 0 0 64px 0;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 20px;
+  font-size: 24px;
+}
+
+.error {
+  color: #666666;
+}
+
+@media (max-width: 768px) {
+  .genres {
+    padding: 16px 0 0;
+  }
+
+  .genres__title {
+    font-size: 24px;
+    line-height: 32px;
+    margin: 0 0 40px 0;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

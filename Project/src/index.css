@@ -1,0 +1,26 @@
+html,
+body {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  min-height: 100vh;
+  font-family: Play, Arial, sans-serif;
+  font-weight: 400;
+  color: #FFFFFF;
+  background: linear-gradient(0deg, #272424b3, #000c), linear-gradient(0deg, #a393f5, #2787f5);
+  position: relative;
+}
+
+main {
+  flex-grow: 1;
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}

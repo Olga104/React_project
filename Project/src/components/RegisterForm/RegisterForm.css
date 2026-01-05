@@ -1,0 +1,111 @@
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0 0 24px 0;
+}
+
+.register-form__title {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  display: flex;
+  margin: 0 0 12px 0;
+  justify-content: center;
+  color: #000000;
+}
+
+.register-form__label--error .register-form__svg path {
+  fill: #FF7575;
+  fill-opacity: 1;
+}
+
+.register-form__svg {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  width: 24px;
+  height: 24px;
+  color: rgba(0, 0, 0, 0.4);
+  transition: fill 0.3s ease-in;
+}
+
+.register-form__input {
+  width: 100%;
+  padding: 16px 16px 16px 52px;
+  border: 1px solid rgba(0, 0, 0, 0.4);
+  border-radius: 8px;
+  font-size: 18px;
+  line-height: 24px;
+  color: #000000;
+  transition: border-color 0.3s ease-in;
+}
+
+.register-form__input::placeholder {
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.register-form__input:focus-visible {
+  outline: none;
+}
+
+.register-form__label:hover .register-form__input,
+.register-form__label:focus-visible .register-form__input {
+  border-color: #B4A9FF;
+}
+
+.register-form__label:hover .register-form__svg path,
+.register-form__label:focus-visible .register-form__svg path {
+  fill: #B4A9FF;
+  fill-opacity: 1;
+}
+
+.register-form__input--error {
+  border-color: #FF7575;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.register-form__label:hover .register-form__input--error,
+.register-form__label:focus-visible .register-form__input--error {
+  border-color: #FF7575;
+}
+
+.register-form__label--error:hover .register-form__svg path,
+.register-form__label--error:focus-visible .register-form__svg path {
+  fill: #FF7575;
+}
+
+.register-form__input--last {
+  margin: 0 0 12px 0;
+}
+
+.register-form__error,
+.login-form__server-error {
+  color: #FF7575;
+}
+
+.register-form__footer {
+  display: flex;
+  justify-content: center;
+}
+
+.register-form__btn {
+  background-color: transparent;
+  color: #000000;
+  padding: 0;
+  border: none;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.3s ease-in;
+}
+
+.register-form__btn:hover,
+.register-form__btn:focus-visible {
+  transform: scale(1.1);
+}
+
+.register-form__btn:focus-visible {
+  outline: none;
+}

@@ -1,0 +1,57 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modal-content {
+  background-color: #FFFFFF;
+  border-radius: 24px;
+  padding: 64px 40px;
+  max-width: 420px;
+  width: 100%;
+  position: relative;
+}
+
+.modal-close {
+  display: flex;
+  position: absolute;
+  top: 0;
+  right: -72px;
+  background-color: #FFFFFF;
+  border: none;
+  cursor: pointer;
+  padding: 12px;
+  border-radius: 24px;
+  transition: transform 0.3s ease-in;
+}
+
+.modal-close:hover,
+.modal-close:focus-visible {
+  transform: scale(1.1);
+}
+
+.modal-close:focus-visible {
+  outline: none;
+}
+
+@media (max-width: 768px) {
+  .modal-content {
+    padding: 64px 20px 32px 20px;
+    width: 100%;
+  }
+
+  .modal-close {
+    top: 8px;
+    right: 8px;
+    background-color: transparent;
+  }
+}

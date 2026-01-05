@@ -1,0 +1,108 @@
+.account-setting {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.account-setting__wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.account-setting__field {
+  display: flex;
+  gap: 16px;
+}
+
+.account-setting__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.account-setting__logo {
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 30px;
+  padding: 14px;
+  display: flex;
+  width: 60px;
+  height: 60px;
+  justify-content: center;
+  align-items: center;
+}
+
+.account-setting__icon path {
+  fill: #FFFFFF;
+  fill-opacity: 1;
+}
+
+.account-setting__label {
+  font-size: 18px;
+  line-height: 24px;
+  color: #FFFFFF;
+}
+
+.account-setting__value {
+  font-size: 24px;
+  line-height: 32px;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .account-setting {
+    gap: 50px;
+  }
+
+  .account-setting__label {
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .account-setting__value {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .account-setting__logo {
+    width: 54px;
+    height: 54px;
+  }
+}
+
+@media (max-width: 768px) {
+  .account-setting {
+    gap: 40px;
+  }
+
+  .account-setting__label {
+    font-size: 14px;
+    line-height: 20px;
+    opacity: 0.5;
+  }
+
+  .account-setting__value {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .account-setting__logo {
+    padding: 12px;
+    width: 48px;
+    height: 48px;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

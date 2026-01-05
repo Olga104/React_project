@@ -1,0 +1,16 @@
+.auth-form__title {
+  padding: 0 0 40px 0;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .auth-form__title {
+    padding: 0 0 32px 0;
+  }
+
+  .auth-form__img {
+    width: 132px;
+    height: 30px;
+  }
+}

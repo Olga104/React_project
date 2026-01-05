@@ -1,0 +1,103 @@
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0 0 24px 0;
+}
+
+.login-form__label {
+  position: relative;
+}
+
+.login-form__label--last {
+  margin: 0 0 12px 0;
+}
+
+.login-form__label--error .login-form__svg path {
+  fill: #FF7575;
+  fill-opacity: 1;
+}
+
+.login-form__svg {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  width: 24px;
+  height: 24px;
+  transition: fill 0.3s ease-in;
+}
+
+.login-form__input {
+  width: 100%;
+  padding: 16px 16px 16px 52px;
+  border: 1px solid rgba(0, 0, 0, 0.4);
+  border-radius: 8px;
+  font-size: 18px;
+  line-height: 24px;
+  color: #000000;
+  transition: border-color 0.3s ease-in;
+}
+
+.login-form__input::placeholder {
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.login-form__input:focus-visible {
+  outline: none;
+}
+
+.login-form__label:hover .login-form__input,
+.login-form__label:focus-visible .login-form__input {
+  border-color: #B4A9FF;
+}
+
+.login-form__label:hover .login-form__svg path,
+.login-form__label:focus-visible .login-form__svg path {
+  fill: #B4A9FF;
+  fill-opacity: 1;
+}
+
+.login-form__input--error {
+  border-color: #FF7575;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.login-form__label--error:hover .login-form__input--error,
+.login-form__label--error:focus-visible .login-form__input--error {
+  border-color: #FF7575;
+}
+
+.login-form__label--error:hover .login-form__svg path,
+.login-form__label--error:focus-visible .login-form__svg path {
+  fill: #FF7575;
+}
+
+.login-form__server-error {
+  color: #FF7575;
+}
+
+.login-form__footer {
+  display: flex;
+  justify-content: center;
+}
+
+.login-form__btn-register {
+  background-color: transparent;
+  color: #000000;
+  padding: 0;
+  border: none;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.3s ease-in;
+}
+
+.login-form__btn-register:hover,
+.login-form__btn-register:focus-visible {
+  transform: scale(1.1);
+}
+
+.login-form__btn-register:focus-visible {
+  outline: none;
+}
